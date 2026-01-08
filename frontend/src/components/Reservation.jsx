@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { Calendar, Clock, Users, Phone } from 'lucide-react';
 import { mockReservation } from '../mock';
-import { useToast } from '../hooks/use-toast';
+import { toast } from 'sonner';
 
 export const Reservation = () => {
   const { toast } = useToast();

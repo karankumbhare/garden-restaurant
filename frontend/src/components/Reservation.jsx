@@ -28,8 +28,7 @@ export const Reservation = () => {
     try {
       const result = await mockReservation(formData);
       if (result.success) {
-        toast({
-          title: "Reservation Confirmed!",
+        toast.success('Reservation Confirmed!', {
           description: `Your table for ${formData.guests} on ${formData.date} at ${formData.time} has been reserved.`,
         });
         setFormData({
@@ -42,10 +41,8 @@ export const Reservation = () => {
         });
       }
     } catch (error) {
-      toast({
-        title: "Error",
-        description: "Failed to make reservation. Please try again.",
-        variant: "destructive"
+      toast.error('Error', {
+        description: 'Failed to make reservation. Please try again.',
       });
     } finally {
       setIsSubmitting(false);

@@ -26,8 +26,7 @@ export const Contact = () => {
     try {
       const result = await mockContactSubmission(formData);
       if (result.success) {
-        toast({
-          title: "Message Sent!",
+        toast.success('Message Sent!', {
           description: "Thank you for contacting us. We'll get back to you soon.",
         });
         setFormData({
@@ -38,10 +37,8 @@ export const Contact = () => {
         });
       }
     } catch (error) {
-      toast({
-        title: "Error",
-        description: "Failed to send message. Please try again.",
-        variant: "destructive"
+      toast.error('Error', {
+        description: 'Failed to send message. Please try again.',
       });
     } finally {
       setIsSubmitting(false);

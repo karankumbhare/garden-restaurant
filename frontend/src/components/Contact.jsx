@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { Mail, Phone, MapPin, Send } from 'lucide-react';
 import { restaurantInfo, mockContactSubmission } from '../mock';
-import { useToast } from '../hooks/use-toast';
+import { toast } from 'sonner';
 
 export const Contact = () => {
   const { toast } = useToast();

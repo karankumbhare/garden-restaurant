@@ -4,7 +4,6 @@ import { mockReservation } from '../mock';
 import { toast } from 'sonner';
 
 export const Reservation = () => {
-  const { toast } = useToast();
   const [formData, setFormData] = useState({
     name: '',
     email: '',
